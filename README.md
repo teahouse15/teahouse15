@@ -1,4 +1,3 @@
-![Github Stats](https://github-readme-stats.vercel.app/api?username=teahouse15)
 
 ### 你好 👋
 
